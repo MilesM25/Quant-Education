@@ -1,0 +1,10 @@
+,TLT,SHY
+Missing days (vs SPY calendar),0,0
+Extra days (not SPY trading days),0,0
+Duplicate dates,0,0
+NaN prices,0,0
+Zero-volume days,0,0
+Price <= 0,0,0
+High < Low,0,0
+Close outside High-Low,0,0
+Daily moves > 10% (check for ticker change / bad print),0,0
